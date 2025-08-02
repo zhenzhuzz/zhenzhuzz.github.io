@@ -2,7 +2,7 @@
 **Academic Pages is a Github Pages template for academic websites.**
 
 # 参考来源
-- 清华特奖本科生 [戴言](https://yandaichn.github.io/) 的个人网站也用的这个模板，最初是看到他的个人网站然后依葫芦画瓢搭建我的网站的,后来发现这个academic page个人网站是一个通用的模板，详情见https://academicpages.github.io/
+- 清华特奖本科生 [戴言](https://yandaichn.github.io/) 的个人网站也用的这个模板(他的github主页在[这里](https://github.com/yandaichn))，最初是看到他的个人网站然后依葫芦画瓢搭建我的网站的,后来发现这个academic page个人网站是一个通用的模板，详情见https://academicpages.github.io/
 - 还有一个北大的 [Jikai Jin](https://jkjin.com/)，但个人感觉他的展现效果一般
 
 # Getting Started
