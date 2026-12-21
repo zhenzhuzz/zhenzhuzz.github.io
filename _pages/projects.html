@@ -1,218 +1,134 @@
 ---
 layout: archive
 title: "Projects"
+title_zh: "项目"
 permalink: /projects/
 author_profile: true
 ---
-
 <div class="projects">
+  {% include sports-projects.html %}
+  <h2 class="academic-heading" id="academic-projects"><span data-locale="en" lang="en">Academic projects</span><span data-locale="zh" lang="zh-CN">学术项目</span></h2>
   <ul class="bibliography" style="list-style: none; padding-left: 0;">
-
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/gif11_机器人加工系统功能展示_20250516.gif" class="image-content">
-          <!-- 使用 Google Drive 视频的嵌入链接 -->
-          <!-- <iframe src="https://drive.google.com/file/d/1IW6d7zLTxaNsqKViqW-QUM10UKJw6B21/preview" width="640" height="320" allow="autoplay"></iframe> -->
+          <a href="/images/gif11_机器人加工系统功能展示_20250516.gif" target="_blank" rel="noopener" class="academic-preview">
+            <video muted playsinline loop preload="none" poster="/images/projects/academic/robotic-milling.jpg" data-preview-video="/files/projects/academic/robotic-milling.mp4" aria-label="Robotic milling system construction" data-alt-zh="机器人铣削系统搭建"></video>
+          </a>
         </div>
         <div class="text-container">
-          <div class="title">Robotic milling system construction</div>
-          <div class="author">0.3 mm average absolute error, motion command delay under 7 ms on ABB’s PC SDK application</div>
-          <div class="periodical"><em>Nov. 2023 ~ Present, Tsinghua University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">Robotic milling system construction</span><span data-locale="zh" lang="zh-CN">机器人铣削系统搭建</span></h3>
+          <div class="author"><span data-locale="en" lang="en">0.3 mm average absolute error, motion command delay under 7 ms on ABB’s PC SDK application</span><span data-locale="zh" lang="zh-CN">基于 ABB PC SDK 控制铣削，平均绝对误差 0.3 mm，运动指令延迟低于 7 ms。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Nov. 2023 – Jun. 2025 · Tsinghua University</span><span data-locale="zh" lang="zh-CN">2023 年 11 月至 2025 年 6 月 · 清华大学</span></div>
           <div class="links">
-                 <a href="https://github.com/zhenzhuzz/CNC-Robot-THU" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Github</a>
-                 <a href="https://drive.google.com/file/d/1IW6d7zLTxaNsqKViqW-QUM10UKJw6B21/preview" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Video</a>
-<!--             <a href="https://www.youtube.com/watch?v=g6yx-9psMI4" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a> -->
+                 <a href="https://github.com/zhenzhuzz/CNC-Robot-THU" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">GitHub</a>
+                 <a href="https://drive.google.com/file/d/1IW6d7zLTxaNsqKViqW-QUM10UKJw6B21/preview" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;"><span data-locale="en" lang="en">Video</span><span data-locale="zh" lang="zh-CN">视频</span></a>
           </div>
         </div>
       </div>
     </li>
-
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/Func_GA.jpg" class="image-content">
+          <img src="/images/Func_GA.jpg" alt="Functionalization and prediction of end milling surface topography based on a quantitative indicator of chatter and forced vibration" data-alt-zh="铣削颤振与强迫振动解耦及表面形貌预测" class="image-content" decoding="async" loading="lazy">
         </div>
         <div class="text-container">
-          <div class="title">Functionalization and prediction of end milling surface topography based on a quantitative indicator of chatter and forced vibration</div>
-          <div class="author">Article under review by 《Journal of Manufacturing Processes》: Milling vibration quantification, Surface topography online reconstruction</div>
-          <div class="periodical"><em>Jun. 2023 ~ Oct. 2024, Tsinghua University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">Functionalization and prediction of end milling surface topography based on a quantitative indicator of chatter and forced vibration</span><span data-locale="zh" lang="zh-CN">铣削颤振与强迫振动解耦及表面形貌预测</span></h3>
+          <div class="author"><span data-locale="en" lang="en">Milling vibrations and surface reconstruction. Published in <a href="https://doi.org/10.1016/j.jmapro.2025.10.007">Journal of Manufacturing Processes</a> in 2025.</span><span data-locale="zh" lang="zh-CN">从加速度信号预测铣削表面形貌。论文发表于 2025 年《<a href="https://doi.org/10.1016/j.jmapro.2025.10.007">Journal of Manufacturing Processes</a>》。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Jun. 2023 – Oct. 2024 · Tsinghua University</span><span data-locale="zh" lang="zh-CN">2023 年 6 月至 2024 年 10 月 · 清华大学</span></div>
           <div class="links">
-                 <a href="https://github.com/zhenzhuzz/ChatterQuantify-SurfaceReconstruct" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Github</a>
-<!--             <a href="https://github.com/JunShao0104/Loc-NeRF-plus" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a> -->
-<!--             <a href="https://www.youtube.com/watch?v=g6yx-9psMI4" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a> -->
+                 <a href="https://github.com/zhenzhuzz/ChatterQuantify-SurfaceReconstruct" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">GitHub</a>
           </div>
         </div>
       </div>
     </li>
-
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/ScientificData.png" class="image-content">
+          <img src="/images/ScientificData.png" alt="3D topographies and vibration signals of end-milling states including stable, forced vibration and chatter" data-alt-zh="稳定、强迫振动和颤振三种铣削状态下的表面形貌与振动信号" class="image-content" decoding="async" loading="lazy">
         </div>
         <div class="text-container">
-          <div class="title">3D topographies and vibration signals of end-milling states including stable, forced vibration and chatter</div>
-          <div class="author">Article under review by 《Scientific Data》: 1160 sets of surface topography scanned by WLI, 1160 sets of corresponding acceleration data during milling.</div>
-          <div class="periodical"><em>Jun. 2023 ~ Oct. 2024, Tsinghua University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">3D topographies and vibration signals of end-milling states including stable, forced vibration and chatter</span><span data-locale="zh" lang="zh-CN">稳定、强迫振动和颤振三种铣削状态下的表面形貌与振动信号</span></h3>
+          <div class="author"><span data-locale="en" lang="en">1,160 surface scans from white-light interferometry paired with acceleration measurements during milling.</span><span data-locale="zh" lang="zh-CN">白光干涉仪测得的 1,160 组表面形貌，逐组对应加工过程中的加速度数据。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Jun. 2023 – Oct. 2024 · Tsinghua University</span><span data-locale="zh" lang="zh-CN">2023 年 6 月至 2024 年 10 月 · 清华大学</span></div>
           <div class="links">
                  <a href="https://zenodo.org/records/15803179?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjFiNDg3NTA1LTZkNTgtNGFkNS1iNTMwLTRhN2VmOWFkMWU5OSIsImRhdGEiOnt9LCJyYW5kb20iOiI0YzVlMmQ3MDEwNDcyZjUyYjA0Njc2NDdjZTYxMDMwOCJ9.Swu9NiMh6Zj1NUxOoszWwjXGzyGD4_oU0jwfgc3Dw2eFtFFlXpRUzFGUjfTOhZCQ_-n9DyepjKyWD53-LquACg" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Dataset</a>
-<!--             <a href="https://github.com/JunShao0104/Loc-NeRF-plus" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a> -->
-<!--             <a href="https://www.youtube.com/watch?v=g6yx-9psMI4" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a> -->
           </div>
         </div>
       </div>
     </li>
-    
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/RapidFD.png" class="image-content">
+          <img src="/images/RapidFD.png" alt="A rapid method to quantify high-frequency-dominant signals based on fixed-interval fractal dimension" data-alt-zh="基于固定间隔分形维数的高频信号快速量化" class="image-content" decoding="async" loading="lazy">
         </div>
         <div class="text-container">
-          <div class="title">A rapid method to quantify high-frequency-dominant signals based on fixed-interval fractal dimension</div>
-          <div class="author">Article accepted: Self-excited vibration (chatter) online detection, Fractal dimension</div>
-          <div class="periodical"><em>Jan. 2024 ~ Jul. 2024, Tsinghua University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">A rapid method to quantify high-frequency-dominant signals based on fixed-interval fractal dimension</span><span data-locale="zh" lang="zh-CN">基于固定间隔分形维数的高频信号快速量化</span></h3>
+          <div class="author"><span data-locale="en" lang="en">Online detection of machining chatter using fractal dimension.</span><span data-locale="zh" lang="zh-CN">利用分形维数在线检测自激振动与颤振。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Jan. 2024 – Jul. 2024 · Tsinghua University</span><span data-locale="zh" lang="zh-CN">2024 年 1 月至 7 月 · 清华大学</span></div>
           <div class="links">
-                 <a href="https://doi.org/10.3390/fractalfract8080455" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Paper</a>
-<!--             <a href="https://github.com/JunShao0104/Loc-NeRF-plus" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a> -->
-<!--             <a href="https://www.youtube.com/watch?v=g6yx-9psMI4" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a> -->
+                 <a href="https://doi.org/10.3390/fractalfract8080455" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;"><span data-locale="en" lang="en">Paper</span><span data-locale="zh" lang="zh-CN">论文</span></a>
           </div>
         </div>
       </div>
     </li>
-<!-- 
-     <li>
-      <div class="pub-row">
-        <div class="image-container">
-          <img src="/images/OpticalGrating.jpg" class="image-content">
-        </div>
-        <div class="text-container">
-          <div class="title">Fabrication of blazed grating by ultrasonic machining</div>
-          <div class="author">Infrared (1–5 µm) with ~50–70% diffraction efficiency applications </div>
-          <div class="periodical"><em>Nov. 2022 ~ Apr. 2023, Tsinghua University</em></div>
-          (More demonstration and code will be updated soon!)
-          <div class="links">
-            % <a href="https://drive.google.com/file/d/1rEk7m628LLQmik8QQDjR7N0RCjglH2Nq/view?usp=sharing" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Report</a>
-            % <a href="https://github.com/JunShao0104/Loc-NeRF-plus" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-            % <a href="https://www.youtube.com/watch?v=g6yx-9psMI4" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a>
-           </div>
-        </div>
-      </div>
-    </li> 
--->
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/Inconel718CuttingForceSim.gif" class="image-content">
+          <a href="/images/Inconel718CuttingForceSim.gif" target="_blank" rel="noopener" class="academic-preview">
+            <video muted playsinline loop preload="none" poster="/images/projects/academic/inconel-718.jpg" data-preview-video="/files/projects/academic/inconel-718.mp4" aria-label="Thermomechanical cutting simulation of nickel-based super alloy (Inconel 718) using Abaqus" data-alt-zh="Inconel 718 镍基高温合金切削热力耦合仿真"></video>
+          </a>
         </div>
         <div class="text-container">
-          <div class="title">Thermomechanical cutting simulation of nickel-based super alloy (Inconel 718) using Abaqus</div>
-          <div class="author">Course: Finite Element Analysis, directed by Dr. Feng Feng</div>
-          <div class="periodical"><em>Sep. 2022 ~ Dec. 2022, Tsinghua University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">Thermomechanical cutting simulation of nickel-based super alloy (Inconel 718) using Abaqus</span><span data-locale="zh" lang="zh-CN">Inconel 718 镍基高温合金切削热力耦合仿真</span></h3>
+          <div class="author"><span data-locale="en" lang="en">Course: Finite Element Analysis, directed by Dr. Feng Feng</span><span data-locale="zh" lang="zh-CN">使用 Abaqus 开展有限元分析，课程由 Feng Feng 博士指导。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Sep. 2022 – Dec. 2022 · Tsinghua University</span><span data-locale="zh" lang="zh-CN">2022 年 9 月至 12 月 · 清华大学</span></div>
           <div class="links">
-            <a href="https://drive.google.com/file/d/12mw5b99At_WTzta6cG_AqMIt4Da1wsAn/view?usp=drive_link" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Slides</a>
-<!--             <a href="https://github.com/wdliu356/Automatic-Parking/tree/real_h_astar" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a> -->
+            <a href="https://drive.google.com/file/d/12mw5b99At_WTzta6cG_AqMIt4Da1wsAn/view?usp=drive_link" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;"><span data-locale="en" lang="en">Slides</span><span data-locale="zh" lang="zh-CN">演示文稿</span></a>
           </div>
         </div>
       </div>
     </li>
-
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/UltrasonicScalpel.jpg" class="image-content">
+          <img src="/images/UltrasonicScalpel.jpg" alt="Design and performance study of ultrasonic scalpel for vertebra cutting" data-alt-zh="脊椎切割用超声骨刀设计与性能研究" class="image-content" decoding="async" loading="lazy">
         </div>
         <div class="text-container">
-          <div class="title">Design and performance study of ultrasonic scalpel for vertebra cutting</div>
-          <div class="author">Undergraduate Thesis, directed by Prof. Fujun Wang</div>
-          <div class="periodical"><em>Dec. 2021 ~ Jun. 2022, Tianjin University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">Design and performance study of ultrasonic scalpel for vertebra cutting</span><span data-locale="zh" lang="zh-CN">脊椎切割用超声骨刀设计与性能研究</span></h3>
+          <div class="author"><span data-locale="en" lang="en">Undergraduate Thesis, directed by Prof. Fujun Wang</span><span data-locale="zh" lang="zh-CN">本科毕业设计，指导教师为 Fujun Wang 教授。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Dec. 2021 – Jun. 2022 · Tianjin University</span><span data-locale="zh" lang="zh-CN">2021 年 12 月至 2022 年 6 月 · 天津大学</span></div>
         </div>
       </div>
     </li>
-
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/CubeSolver.gif" class="image-content">
+          <a href="/images/CubeSolver.gif" target="_blank" rel="noopener" class="academic-preview">
+            <video muted playsinline loop preload="none" poster="/images/projects/academic/cube-solver.jpg" data-preview-video="/files/projects/academic/cube-solver.mp4" aria-label="A robotic gripper that solves a Rubik’s Cube in 27.717 seconds" data-alt-zh="魔方还原机器人"></video>
+          </a>
         </div>
         <div class="text-container">
-          <div class="title">Make the fastest robotic gripper to solve Rubik’s Cube (27.717 seconds solved)</div>
-          <div class="author">4th China University Intelligent Robot Creative Competition</div>
-          <div class="periodical"><em>Jun. 2021 ~ Aug. 2021, Tianjin University</em></div>
+          <h3 class="title"><span data-locale="en" lang="en">A robotic gripper that solves a Rubik’s Cube in 27.717 seconds</span><span data-locale="zh" lang="zh-CN">魔方还原机器人</span></h3>
+          <div class="author"><span data-locale="en" lang="en">4th China University Intelligent Robot Creative Competition</span><span data-locale="zh" lang="zh-CN">第四届全国大学生智能机器人创意大赛，机械臂用时 27.717 秒完成还原。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">Jun. 2021 – Aug. 2021 · Tianjin University</span><span data-locale="zh" lang="zh-CN">2021 年 6 月至 8 月 · 天津大学</span></div>
           <div class="links">
-                 <a href="https://github.com/zhenzhuzz/Cube-Solving-Robot-TJU" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">Github</a>
-<!--             <a href="https://github.com/JunShao0104/Loc-NeRF-plus" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a> -->
-<!--             <a href="https://www.youtube.com/watch?v=g6yx-9psMI4" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a> -->
+                 <a href="https://github.com/zhenzhuzz/Cube-Solving-Robot-TJU" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:14px;">GitHub</a>
           </div>
         </div>
       </div>
     </li>
-    
     <li>
       <div class="pub-row">
         <div class="image-container">
-          <img src="/images/soft_robot_drawing.jpg" class="image-content">
+          <img src="/images/soft_robot_drawing.jpg" alt="Design and fabrication of soft manipulator with compound structure" data-alt-zh="复合结构软体机械臂设计与制造" class="image-content" decoding="async" loading="lazy">
         </div>
         <div class="text-container">
-          <div class="title">Design and fabrication of soft manipulator with compound structure</div>
-          <div class="author">Undergraduate Entrepreneurship Project, directed by Prof. Fujun Wang</div>
-          <div class="periodical"><em>May. 2020 ~ May. 2021, Tianjin University</em></div>
-          (More demonstration and code will be updated soon!)
+          <h3 class="title"><span data-locale="en" lang="en">Design and fabrication of soft manipulator with compound structure</span><span data-locale="zh" lang="zh-CN">复合结构软体机械臂设计与制造</span></h3>
+          <div class="author"><span data-locale="en" lang="en">Undergraduate Entrepreneurship Project, directed by Prof. Fujun Wang</span><span data-locale="zh" lang="zh-CN">本科生创业项目，指导教师为 Fujun Wang 教授。</span></div>
+          <div class="periodical"><span data-locale="en" lang="en">May. 2020 – May. 2021 · Tianjin University</span><span data-locale="zh" lang="zh-CN">2020 年 5 月至 2021 年 5 月 · 天津大学</span></div>
         </div>
       </div>
     </li>
-
-
   </ul>
 </div>
-
-<style>
-  .title {
-    font-weight: bold;
-  }
-
-   .pub-row {
-    display: flex;
-    align-items: flex-start; /* Align both containers at the top */
-    margin-bottom: 30px; /* Space between items */
-  }
-
-  /* Image container */
-  .image-container {
-      position: relative;
-      width: 450px; /* Fixed width */
-      height: auto; /* Allow the height to be dynamic based on content */
-      overflow: hidden;
-      display: flex;
-      border-radius: 15px; /* Rounded corners, adjust the radius to your preference */
-      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Optional: Adds a soft shadow around the
-      justify-content: flex-start; /* Align the content at the top */
-  }
-
-  /* Image content */
-  .image-content {
-      width: 100%;
-      height: auto;
-      object-fit: contain; /* Ensure the image/video fits the container without cropping */
-      align-self: flex-start; /* Align the image content to the top */
-  }
-
-  /* Text container */
-  .text-container {
-      flex: 1;
-      padding-right: 0px;
-      padding-left: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start; /* Align the text container content at the top */
-      align-self: flex-start; /* Ensure the text container starts from the top */
-  }
-  
-</style>

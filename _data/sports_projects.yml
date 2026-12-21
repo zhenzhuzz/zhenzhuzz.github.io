@@ -1,0 +1,63 @@
+- id: camera-simulation
+  en: AI sports camera design
+  zh: AI 体育导播相机产品定义
+  home_en: Camera design
+  home_zh: 相机设计
+  text_en: I defined three cameras for youth sports. The simulation shows how a sideline sprint, a taller tripod and a gust of wind change the shot.
+  text_zh: 为青少年比赛和训练规划三款相机。用三维仿真检查边线冲刺能否跟住、升高机位能拍多远，以及六级风下画面如何晃动。
+  alt_en: A dual-lens camera, a moving gimbal and a simulated football pitch
+  alt_zh: 双镜头相机、云台运动和球场视野仿真
+  watch: "1:13"
+  detail: "https://n8r2cr07gk.feishuapp.com/app/app_17e31huzxb4"
+  detail_en: 3D simulator
+  detail_zh: 三维仿真
+  chapters:
+    - [0, "Sideline tracking", "边线跟拍"]
+    - [8.4, "Clearance", "碰撞检查"]
+    - [12.5, "Gimbal & zoom", "云台与变焦"]
+    - [21.8, "Wind", "风致扰动"]
+    - [29.2, "Audio", "收音"]
+    - [32.8, "Shot selection", "导播切镜"]
+    - [51.5, "Accessories", "配件"]
+    - [67.9, "Assembly", "整机装配"]
+- id: match-director
+  en: Automated sports broadcasting
+  zh: 多运动赛事自动导播
+  home_en: Match directing
+  home_zh: 赛事导播
+  text_en: When should the camera follow the ball or hold a wide shot? Watch a football attack, then see how pitch markings, player tracks and referee whistles guide the cut.
+  text_zh: 什么时候跟球，什么时候留在全景？从一次足球进攻看起，回看场地标定、人球跟踪和裁判哨声如何影响切镜。
+  alt_en: Match footage with the camera crop, player tracks and an event timeline
+  alt_zh: 足球实拍中的导播取景框、球员跟踪与事件时间轴
+  watch: "1:29"
+  detail: "https://n8r2cr07gk.feishuapp.com/app/app_17meb19c31m"
+  detail_en: Five sports
+  detail_zh: 五项运动算法
+  chapters:
+    - [0, "Auto directing", "自动导播"]
+    - [21.9, "Replay prototype", "赛后原型"]
+    - [40.6, "Pitch calibration", "场地"]
+    - [55.5, "Players & ball", "人和球"]
+    - [70, "Match events", "比赛事件"]
+- id: training-review
+  en: Training analysis and auto-editing
+  zh: 运动训练分析与自动剪辑
+  home_en: Training review
+  home_zh: 训练复盘
+  text_en: Of 273 recordings, 249 qualified for evaluation. Six excerpts show how I refined ball tracks and action timing in football and baseball drills.
+  text_zh: 从 273 条原片中筛出 249 条可评视频，核对训练计数与剪辑。选取 6 段足球、棒球训练画面，同步对比两版球路与动作标注。
+  alt_en: Football drills and baseball practice shown with two versions of the annotations
+  alt_zh: 足球与棒球训练片段的两版动作和球路标注
+  watch: "1:24"
+  detail: "https://n8r2cr07gk.feishuapp.com/app/app_17dx616ddr6#six"
+  detail_en: Six comparisons
+  detail_zh: 六条对照
+  method: "https://n8r2cr07gk.feishuapp.com/app/app_17dx616ddr6#whitebox"
+  chapters:
+    - [0, "Camera views", "动作与机位"]
+    - [21.1, "Shooting", "射门"]
+    - [29, "Wall passes", "对墙接传"]
+    - [37.2, "Juggling", "颠球"]
+    - [48.8, "Batting", "击球"]
+    - [62.8, "Catching", "接球"]
+    - [76.6, "Pitching", "投球"]

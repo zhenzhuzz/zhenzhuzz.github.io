@@ -6,18 +6,23 @@
 
 main:
   - title: "Publications"
+    zh: "论文"
     url: /publications/
 
   - title: "Awards"
+    zh: "荣誉"
     url: /awards/    
 
   - title: "Projects"
+    zh: "项目"
     url: /projects/  
     
   - title: "Global"
+    zh: "国际交流"
     url: /global/  
     
-  - title: "CV (PDF)"
+  - title: "Academic CV (PDF)"
+    zh: "学术简历 (PDF)"
     url: /CV_ZhenZhu.pdf
     # url: /cv/
 

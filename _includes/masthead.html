@@ -4,7 +4,7 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+        <button type="button" aria-label="Menu" aria-expanded="false" aria-controls="more-navigation"><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
           {% for link in site.data.navigation.main %}
@@ -13,11 +13,12 @@
               {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{% if link.zh %}<span data-locale="en" lang="en">{{ link.title }}</span><span data-locale="zh" lang="zh-CN">{{ link.zh }}</span>{% else %}{{ link.title }}{% endif %}</a></li>
           {% endfor %}
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul class="hidden-links hidden" id="more-navigation"></ul>
       </nav>
+      <button type="button" id="switch-language" hidden><span data-locale="en" lang="en">中文</span><span data-locale="zh" lang="zh-CN">EN</span></button>
     </div>
   </div>
 </div>
