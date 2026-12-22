@@ -13,18 +13,6 @@ redirect_from:
   <p><span data-locale="en" lang="en">My background is in mechanical engineering. At <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, I built a robotic milling system and studied how vibrations shape a machined surface. I now use simulation and match footage to test camera behavior on the field.</span><span data-locale="zh" lang="zh-CN">我在<a href="https://www.tsinghua.edu.cn/">清华大学</a>读机械工程硕士时，搭建了机器人铣削系统，研究振动如何改变工件表面。现在，我用三维仿真与比赛实拍检验相机在场边的表现。</span></p>
 </div>
 
-<div class="home-work">
-  <h2><a href="/projects/"><span data-locale="en" lang="en">Selected projects</span><span data-locale="zh" lang="zh-CN">代表项目</span> <span aria-hidden="true">↗</span></a></h2>
-  <div class="home-films">
-    {% for work in site.data.sports_projects %}
-    <a href="/projects/#{{ work.id }}">
-      <img width="480" height="264" src="/images/projects/{{ work.id }}.jpg" alt="">
-      <span class="home-caption"><span data-locale="en" lang="en">{{ work.home_en }}</span><span data-locale="zh" lang="zh-CN">{{ work.home_zh }}</span><small>{{ work.watch }}</small></span>
-    </a>
-    {% endfor %}
-  </div>
-</div>
-
 <div class="profile-news">
   <h2><span data-locale="en" lang="en">Recent News</span><span data-locale="zh" lang="zh-CN">近况</span></h2>
   <ul class="news-list">

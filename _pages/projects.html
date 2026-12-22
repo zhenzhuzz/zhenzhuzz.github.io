@@ -6,8 +6,13 @@ permalink: /projects/
 author_profile: true
 ---
 <div class="projects">
-  {% include sports-projects.html %}
-  <h2 class="academic-heading" id="academic-projects"><span data-locale="en" lang="en">Academic projects</span><span data-locale="zh" lang="zh-CN">学术项目</span></h2>
+  <div class="section-line">
+    <h2 id="academic-projects"><span data-locale="en" lang="en">Academic projects</span><span data-locale="zh" lang="zh-CN">学术项目</span></h2>
+    <button id="toggle-motion" type="button" hidden>
+      <span data-action="stop"><span data-locale="en" lang="en">Pause previews</span><span data-locale="zh" lang="zh-CN">暂停动图</span></span>
+      <span data-action="start"><span data-locale="en" lang="en">Play previews</span><span data-locale="zh" lang="zh-CN">播放动图</span></span>
+    </button>
+  </div>
   <ul class="bibliography" style="list-style: none; padding-left: 0;">
     <li>
       <div class="pub-row">

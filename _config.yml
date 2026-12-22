@@ -157,6 +157,9 @@ include:
   - _pages
   - files
 exclude:
+  - files/projects/camera-simulation.mp4
+  - files/projects/match-director.mp4
+  - files/projects/training-review.mp4
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

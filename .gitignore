@@ -1,5 +1,9 @@
 # Ignore the contents of the _site directory and other cache directories
 _site/
+/files/projects/*.mp4
+/files/projects/*.vtt
+/images/projects/*.gif
+/images/projects/*.jpg
 .sass-cache/
 
 # Ignore the directory for local files during development
