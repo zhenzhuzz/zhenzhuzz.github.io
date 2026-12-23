@@ -21,8 +21,8 @@ main:
     zh: "国际交流"
     url: /global/  
     
-  - title: "Academic CV (PDF)"
-    zh: "学术简历 (PDF)"
+  - title: "CV (PDF)"
+    zh: "简历 (PDF)"
     url: /CV_ZhenZhu.pdf
     # url: /cv/
 

@@ -5,7 +5,7 @@
   const menu = document.querySelector("#site-nav > button");
   const menuLinks = document.getElementById("more-navigation");
   const pageTitle = document.title;
-  const heading = document.querySelector(".page__title");
+  const heading = document.querySelector(".page__title [data-locale], .archive h2 [data-locale]")?.parentElement;
   const labels = Array.from(document.querySelectorAll("[data-alt-zh]"));
 
   labels.forEach(node => {
@@ -22,14 +22,6 @@
     });
     const title = heading && heading.querySelector('[data-locale="zh"]');
     document.title = zh && title ? title.textContent + " · 朱镇" : pageTitle;
-    document.querySelectorAll(".sports-project").forEach(item => {
-      const label = item.querySelector('.title [data-locale="' + (zh ? "zh" : "en") + '"]').textContent;
-      const cc = item.querySelector("[data-captions]");
-      cc.title = zh ? "英文字幕" : "English subtitles";
-      cc.setAttribute("aria-label", cc.title);
-      item.querySelectorAll(".watch-area, .watch-area video").forEach(el => el.setAttribute("aria-label", label));
-      item.querySelectorAll("[data-watch]").forEach(el => el.setAttribute("aria-label", (zh ? "观看视频 · " : "Watch video · ") + label));
-    });
     window.dispatchEvent(new Event("resize"));
   }
 
@@ -58,146 +50,36 @@
     });
   }
 
-  const toggle = document.getElementById("toggle-motion");
-  if (!toggle) return;
+  const previews = [...document.querySelectorAll("video[data-preview-video]")];
+  if (!previews.length) return;
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const previews = Array.from(document.querySelectorAll("[data-preview], [data-preview-video]"));
   const visible = new Set();
-  const defaultMotion = () => !motion.matches && !(navigator.connection && navigator.connection.saveData);
-  let animate = defaultMotion();
-  let current = null;
-
-  function updatePreview(node) {
-    const show = animate && visible.has(node) && !document.hidden && !current;
-    if (node.tagName === "VIDEO") {
-      if (show) {
-        if (!node.hasAttribute("src")) node.src = node.dataset.previewVideo;
-        node.muted = true;
-        node.play().catch(() => {});
-      } else node.pause();
-    } else {
-      if (!node.dataset.poster) node.dataset.poster = node.getAttribute("src");
-      const src = show && !node.dataset.unavailable ? node.dataset.preview : node.dataset.poster;
-      if (node.getAttribute("src") !== src) node.src = src;
-    }
-  }
 
   function refresh() {
-    toggle.querySelector('[data-action="stop"]').hidden = !animate;
-    toggle.querySelector('[data-action="start"]').hidden = animate;
-    previews.forEach(updatePreview);
+    previews.forEach(video => {
+      if (!visible.has(video) || motion.matches || document.hidden || navigator.connection?.saveData) {
+        video.pause();
+        return;
+      }
+      if (!video.hasAttribute("src")) video.src = video.dataset.previewVideo;
+      video.muted = true;
+      video.play().catch(() => {});
+    });
   }
 
-  previews.filter(el => el.tagName === "IMG").forEach(img => {
-    img.addEventListener("error", () => {
-      if (img.getAttribute("src") !== img.dataset.preview) return;
-      img.dataset.unavailable = "true";
-      updatePreview(img);
-    });
-  });
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) visible.add(entry.target);
         else visible.delete(entry.target);
-        updatePreview(entry.target);
       });
-    }, { rootMargin: "70px" });
-    previews.forEach(node => observer.observe(node));
+      refresh();
+    });
+    previews.forEach(video => observer.observe(video));
   } else {
-    previews.forEach(node => visible.add(node));
+    previews.forEach(video => visible.add(video));
+    refresh();
   }
-  toggle.hidden = false;
-  toggle.addEventListener("click", () => {
-    animate = !animate;
-    refresh();
-  });
-  if (motion.addEventListener) motion.addEventListener("change", () => {
-    animate = defaultMotion();
-    refresh();
-  });
+  motion.addEventListener?.("change", refresh);
   document.addEventListener("visibilitychange", refresh);
-
-  function closeFilm(restore) {
-    if (!current) return;
-    const { item, area, player, trigger } = current;
-    current = null;
-    player.pause();
-    player.removeAttribute("src");
-    player.load();
-    item.classList.remove("is-playing");
-    area.hidden = true;
-    refresh();
-    if (restore) {
-      trigger.focus({ preventScroll: true });
-      item.scrollIntoView({ block: "nearest" });
-    }
-  }
-
-  document.querySelectorAll(".sports-project").forEach(item => {
-    const area = item.querySelector(".watch-area");
-    const player = area.querySelector("video");
-    const close = area.querySelector("[data-close]");
-    const retry = area.querySelector(".watch-retry");
-    const captions = area.querySelector("[data-captions]");
-    const subtitle = player.textTracks[0];
-    const ccState = () => captions.setAttribute("aria-pressed", String(subtitle.mode === "showing"));
-    if (subtitle) {
-      captions.addEventListener("click", () => {
-        subtitle.mode = subtitle.mode === "showing" ? "disabled" : "showing";
-        ccState();
-      });
-      player.textTracks.addEventListener("change", ccState);
-    } else captions.hidden = true;
-    const cues = Array.from(area.querySelectorAll("[data-start]"));
-    if (!player.canPlayType("video/mp4")) return;
-    function highlight() {
-      const index = cues.reduce((last, cue, i) => Number(cue.dataset.start) <= player.currentTime ? i : last, 0);
-      cues.forEach((cue, i) => {
-        if (i === index) cue.setAttribute("aria-current", "true");
-        else cue.removeAttribute("aria-current");
-      });
-    }
-    item.querySelectorAll("[data-watch]").forEach(trigger => {
-      trigger.setAttribute("aria-controls", area.id);
-      trigger.addEventListener("click", event => {
-        if (event.metaKey || event.shiftKey || event.ctrlKey || event.altKey || event.button !== 0) return;
-        event.preventDefault();
-        closeFilm(false);
-        current = { item, area, player, trigger };
-        area.hidden = false;
-        retry.hidden = true;
-        player.hidden = false;
-        item.classList.add("is-playing");
-        player.src = trigger.href;
-        if (subtitle) ccState();
-        player.play().catch(() => {});
-        highlight();
-        refresh();
-        close.focus({ preventScroll: true });
-        item.scrollIntoView({ block: "start" });
-      });
-    });
-    cues.forEach(cue => cue.addEventListener("click", () => {
-      player.currentTime = Number(cue.dataset.start);
-      highlight();
-      player.play().catch(() => {});
-    }));
-    player.addEventListener("timeupdate", highlight);
-    player.addEventListener("error", () => {
-      if (current && current.player === player && player.hasAttribute("src")) {
-        retry.hidden = false;
-        player.hidden = true;
-      }
-    });
-    close.addEventListener("click", () => closeFilm(true));
-  });
-  window.addEventListener("hashchange", () => {
-    if (current && location.hash !== "#" + current.item.id) closeFilm(false);
-  });
-  window.addEventListener("pagehide", () => closeFilm(false));
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape" && !document.fullscreenElement) closeFilm(true);
-  });
-  refresh();
 })();
